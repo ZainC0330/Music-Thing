@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@layer components{
+
+    .growItem:hover{
+        transition-duration: 300ms;
+        scale: 1.05
+    }
+
+    .clickItem:active{
+        transition-duration: 50ms;
+        scale: 0.95;
+    }
+
+}
